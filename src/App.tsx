@@ -26,7 +26,7 @@ const PomodoroTimer: React.FC = () => {
 
   const [notificationPermission, setNotificationPermission] = useState<NotificationPermission>('default');
 
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
+  const intervalRef = useRef<number | null>(null);
 
   // Request notification permission on component mount
   useEffect(() => {
